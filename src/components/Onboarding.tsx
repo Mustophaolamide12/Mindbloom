@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { saveSettings, getSettings } from '../utils/storage';
+import { saveSettings } from '../utils/storage';
 import { UserSettings } from '../types';
 
 interface OnboardingProps {
