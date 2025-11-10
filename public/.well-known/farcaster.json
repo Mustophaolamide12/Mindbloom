@@ -1,0 +1,17 @@
+{
+  "accountAssociation": {
+    "header": "MoodBloom",
+    "payload": "v1"
+  },
+  "frame": {
+    "version": "2",
+    "name": "MoodBloom",
+    "iconUrl": "https://moodbloom.app/icon.png",
+    "homeUrl": "https://moodbloom.app",
+    "imageUrl": "https://moodbloom.app/preview.png",
+    "buttonTitle": "Open MoodBloom",
+    "splashImageUrl": "https://moodbloom.app/splash.png",
+    "splashBackgroundColor": "#f5f3ff",
+    "webhookUrl": "https://moodbloom.app/api/webhook"
+  }
+}
